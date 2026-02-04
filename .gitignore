@@ -1,0 +1,23 @@
+# Terraform sensitive files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+*.tfvars
+
+# macOS
+.DS_Store
+._*
+
+# Personal files
+*.docx
+*.doc
+*.pdf
+
+# Exclude everything except projects/2tier
+/*
+!/projects/
+/projects/*
+!/projects/2tier/
